@@ -1,1 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - MANEB Results App</title>
+  <meta name="description" content="Privacy Policy for MANEB Results App by GreenGoldSpaces">
+  <link rel="icon" type="image/png" href="logo.png">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #0f0f1a;
+      color: #eee;
+      min-height: 100vh;
+      line-height: 1.7;
+    }
+    /* Header */
+    .header {
+      background: linear-gradient(135deg, #1a237e, #283593);
+      padding: 30px 20px;
+      text-align: center;
+      border-bottom: 3px solid #3949ab;
+    }
+    .header img {
+      width: 60px;
+      height: 60px;
+      border-radius: 12px;
+      margin-bottom: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    }
+    .header h1 { font-size: 22px; font-weight: 700; color: #fff; margin-bottom: 4px; }
+    .header p { color: #9fa8da; font-size: 13px; }
+    .header .back-btn {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 8px 20px;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 20px;
+      color: #c5cae9;
+      text-decoration: none;
+      font-size: 13px;
+      transition: background 0.2s;
+    }
+    .header .back-btn:hover { background: rgba(255,255,255,0.2); }
 
+    /* Content */
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px 60px;
+    }
+
+    .last-updated {
+      background: #1e1e2e;
+      border: 1px solid #2a2a3e;
+      border-radius: 10px;
+      padding: 12px 16px;
+      font-size: 12px;
+      color: #7986cb;
+      margin-bottom: 30px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section {
+      background: #1e1e2e;
+      border: 1px solid #2a2a3e;
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+
+    .section h2 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #7986cb;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #2a2a3e;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section h3 {
+      font-size: 14px;
+      font-weight: 600;
+      color: #9fa8da;
+      margin: 16px 0 8px;
+    }
+
+    .section p {
+      font-size: 13px;
+      color: #bbb;
+      margin-bottom: 12px;
+    }
+
+    .section ul {
+      list-style: none;
+      margin-bottom: 12px;
+    }
+
+    .section ul li {
+      font-size: 13px;
+      color: #bbb;
+      padding: 6px 0 6px 20px;
+      position: relative;
+      border-bottom: 1px solid #252540;
+    }
+
+    .section ul li:last-child { border-bottom: none; }
+
+    .section ul li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: #7986cb;
+    }
+
+    /* SDK Cards */
+    .sdk-card {
+      background: #252540;
+      border: 1px solid #3949ab;
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+
+    .sdk-card h4 {
+      font-size: 14px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sdk-card p {
+      font-size: 12px;
+      color: #aaa;
+      margin-bottom: 10px;
+    }
+
+    .sdk-links {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .sdk-links a {
+      font-size: 11px;
+      color: #7986cb;
+      text-decoration: none;
+      background: #1e1e2e;
+      padding: 4px 12px;
+      border-radius: 12px;
+      border: 1px solid #3949ab;
+    }
+
+    .sdk-links a:hover { background: #3949ab; color: #fff; }
+
+    /* Contact */
+    .contact-card {
+      background: #1a237e;
+      border: 1px solid #3949ab;
+      border-radius: 14px;
+      padding: 24px;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .contact-card h2 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+
+    .contact-card p {
+      font-size: 13px;
+      color: #9fa8da;
+      margin-bottom: 14px;
+    }
+
+    .contact-card a {
+      display: inline-block;
+      padding: 10px 24px;
+      background: #fff;
+      color: #1a237e;
+      border-radius: 20px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .contact-card a:hover { background: #e8eaf6; }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: #555;
+      font-size: 12px;
+      border-top: 1px solid #1e1e2e;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    <img src="logo.png" alt="MANEB Results App" onerror="this.style.display='none'">
+    <h1>Privacy Policy</h1>
+    <p>MANEB Results App by GreenGoldSpaces</p>
+    <a href="index.php" class="back-btn">← Back to Download</a>
+  </div>
+
+  <div class="container">
+
+    <!-- Last Updated -->
+    <div class="last-updated">
+      📅 Last updated: May 04, 2026
+    </div>
+
+    <!-- Introduction -->
+    <div class="section">
+      <h2>📋 Introduction</h2>
+      <p>This Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your information when You use the Service and tells You about Your privacy rights and how the law protects You.</p>
+      <p>We use Your Personal data to provide and improve the Service. By using the Service, You agree to the collection and use of information in accordance with this Privacy Policy.</p>
+    </div>
+
+    <!-- Definitions -->
+    <div class="section">
+      <h2>📖 Definitions</h2>
+      <ul>
+        <li><strong>Application</strong> — refers to MANEB Results App, the software program provided by the Company.</li>
+        <li><strong>Company</strong> — refers to GreenGoldSpaces.</li>
+        <li><strong>Country</strong> — refers to Malawi.</li>
+        <li><strong>Device</strong> — any device that can access the Service such as a computer, cellphone or digital tablet.</li>
+        <li><strong>Personal Data</strong> — any information that relates to an identified or identifiable individual.</li>
+        <li><strong>Service</strong> — refers to the Application.</li>
+        <li><strong>Usage Data</strong> — data collected automatically, either generated by the use of the Service or from the Service infrastructure itself.</li>
+        <li><strong>You</strong> — the individual accessing or using the Service.</li>
+      </ul>
+    </div>
+
+    <!-- Data Collected -->
+    <div class="section">
+      <h2>📊 Data We Collect</h2>
+      <h3>Personal Data</h3>
+      <p>While using Our Service, We may collect personally identifiable information including:</p>
+      <ul>
+        <li>Usage Data (IP address, device type, browser type)</li>
+        <li>Device identifiers and diagnostic data</li>
+        <li>Mobile device information when accessing via mobile</li>
+      </ul>
+      <h3>Usage Data</h3>
+      <p>Usage Data is collected automatically and may include your device's IP address, browser type and version, pages visited, time and date of visit, time spent on pages, and other diagnostic data.</p>
+    </div>
+
+    <!-- How We Use Data -->
+    <div class="section">
+      <h2>🎯 How We Use Your Data</h2>
+      <ul>
+        <li>To provide and maintain our Service</li>
+        <li>To monitor usage of our Service</li>
+        <li>To manage Your Account and registration</li>
+        <li>To contact You regarding updates and security notifications</li>
+        <li>To provide news and general information about our services</li>
+        <li>To manage Your requests to Us</li>
+        <li>For data analysis and identifying usage trends</li>
+        <li>To evaluate and improve our Service</li>
+      </ul>
+    </div>
+
+    <!-- Data Sharing -->
+    <div class="section">
+      <h2>🤝 Data Sharing</h2>
+      <p>We may share Your personal information in the following situations:</p>
+      <ul>
+        <li><strong>With Service Providers</strong> — to monitor and analyze use of our Service</li>
+        <li><strong>For business transfers</strong> — during merger, acquisition or asset sale</li>
+        <li><strong>With Affiliates</strong> — who are required to honor this Privacy Policy</li>
+        <li><strong>With business partners</strong> — to offer products, services or promotions</li>
+        <li><strong>With Your consent</strong> — for any other purpose with Your consent</li>
+      </ul>
+    </div>
+
+    <!-- Data Retention -->
+    <div class="section">
+      <h2>🗄️ Data Retention & Deletion</h2>
+      <p>The Company will retain Your Personal Data only for as long as is necessary for the purposes set out in this Privacy Policy. We will retain and use Your Personal Data to comply with our legal obligations, resolve disputes, and enforce our legal agreements.</p>
+      <p>You have the right to delete or request that We assist in deleting the Personal Data that We have collected about You. You may contact Us to request access to, correct, or delete any personal information.</p>
+    </div>
+
+    <!-- Security -->
+    <div class="section">
+      <h2>🔒 Security</h2>
+      <p>The security of Your Personal Data is important to Us. While We strive to use commercially acceptable means to protect Your Personal Data, no method of transmission over the Internet or electronic storage is 100% secure. We cannot guarantee its absolute security.</p>
+    </div>
+
+    <!-- Children -->
+    <div class="section">
+      <h2>👶 Children's Privacy</h2>
+      <p>Our Service does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from anyone under the age of 13. If You are a parent or guardian and You are aware that Your child has provided Us with Personal Data, please contact Us immediately.</p>
+    </div>
+
+    <!-- Third Party SDKs -->
+    <div class="section">
+      <h2>🔌 Third-Party SDKs</h2>
+      <p>This application integrates the following third-party SDKs:</p>
+
+      <div class="sdk-card">
+        <h4>🍯 Honeygain SDK</h4>
+        <p>This app includes the Honeygain SDK, which allows users to optionally share a portion of their unused internet bandwidth. Participation is entirely voluntary and requires explicit user consent. Only the device's IP address is collected by Honeygain. No personal information, device content, or app activity is accessed. Users can opt out at any time from the app settings.</p>
+        <div class="sdk-links">
+          <a href="https://sdk.honeygain.com/tos/" target="_blank">Terms of Service</a>
+          <a href="https://sdk.honeygain.com/privacy-policy/" target="_blank">Privacy Policy</a>
+        </div>
+      </div>
+
+      <div class="sdk-card">
+        <h4>🌐 Bright Data SDK</h4>
+        <p>In return for premium features, users may choose to enable Web Indexing by Bright Data. By doing so, users allow Bright Data to use their device's free resources and IP address to download public web data. None of your personal information is collected except your IP address. Users may opt out at any time from the app settings.</p>
+        <div class="sdk-links">
+          <a href="https://bright-sdk.com/eula" target="_blank">EULA</a>
+          <a href="https://brightdata.com/legal/sdk-privacy" target="_blank">Privacy Policy</a>
+          <a href="https://brightdata.com/sdk/information" target="_blank">More Info</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Changes -->
+    <div class="section">
+      <h2>🔄 Changes to This Policy</h2>
+      <p>We may update Our Privacy Policy from time to time. We will notify You of any changes by posting the new Privacy Policy on this page and updating the "Last updated" date at the top. You are advised to review this Privacy Policy periodically for any changes.</p>
+    </div>
+
+    <!-- Contact -->
+    <div class="contact-card">
+      <h2>📬 Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, you can contact us:</p>
+      <a href="mailto:jsquaremw@gmail.com">📧 jsquaremw@gmail.com</a>
+    </div>
+
+  </div>
+
+  <footer>
+    &copy; 2026 Results Apps from <strong style="color:#7986cb;">GreenGoldSpaces</strong>. All rights reserved.
+    &nbsp;|&nbsp; <a href="index.php" style="color:#7986cb; text-decoration:none;">Download App</a>
+  </footer>
+
+</body>
+</html>
